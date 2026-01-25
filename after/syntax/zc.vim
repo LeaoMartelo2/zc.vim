@@ -5,7 +5,7 @@ unlet! b:current_syntax
 syntax include @cCode syntax/c.vim
 let b:current_syntax = s:old_syntax
 
-syntax keyword zcStatement if else switch case default return fn defer println trait self include
+syntax keyword zcStatement if else switch case default return fn defer println print eprintln eprint trait self include
     \ containedin=ALLBUT,zcString,zcRawBlock
 
 syntax keyword zcBoolean true false

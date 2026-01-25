@@ -1,3 +1,14 @@
-### too much effort to make a readme, if you're here you know what Zen-C is and how to install this on vim
+## Synxtax highlight for [Zen-C](https://github.com/z-libs/Zen-C) 
 
-<img width="357" height="678" alt="image" src="https://github.com/user-attachments/assets/916385c6-52a9-4eea-844c-6cdfedca9dcc" />
+If you are here you are here you know what Zen-C is and how do install this on vim.
+
+```vim
+Plug 'LeaoMartelo2/zc.vim'
+```
+
+<img src="readme/1.png"/>
+
+### Current issues:
+
+- Some keyword highlights leak inside comments in raw{} blocks (where it uses regular C highlight)
+- "string {interpolation}" highlight leak inside strings in raw{} blocks
